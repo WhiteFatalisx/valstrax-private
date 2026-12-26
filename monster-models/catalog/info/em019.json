@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em019_00",
+      "em": "em019",
+      "title": "盾蟹",
+      "nameEn": "Daimyo Hermitaur",
+      "nameJa": "ダイミョウザザミ",
+      "game": "怪物猎人：崛起",
+      "games": [
+        "怪物猎人：崛起"
+      ],
+      "species": "甲壳种",
+      "detail": "盾蟹 · 184 个原版动作",
+      "iconFile": "em019_00_icon.png",
+      "iconSize": 122480,
+      "iconSha": "93b3fa14376de351d48854c1b1404d35b5c49fa0da848718ba4abd3857e3214a",
+      "releaseTag": "daimyo-hermitaur-sunbreak-2026-12-27",
+      "file": "DaimyoHermitaur_All_Actions.glb",
+      "size": 71436708,
+      "sha": "8a2639fb55461081d5967d0047441532002d6243beafecbd37a62679f505aafd"
+    }
+  ]
+}

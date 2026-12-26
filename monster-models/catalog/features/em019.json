@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "em019_00",
+      "sha": "8a2639fb55461081d5967d0047441532002d6243beafecbd37a62679f505aafd",
+      "ambientLux": 22000,
+      "cameraAnchor": "Cog",
+      "cameraFollowDefault": false,
+      "cameraHome": [
+        2.7,
+        1.2,
+        4
+      ],
+      "defaultAnimation": "MAIN | em019_00_00 | 0001 | em019_00_00001_Loop",
+      "displacementDefault": true,
+      "fillLux": 18000,
+      "hiddenNodes": [],
+      "inlineDisplacement": {
+        "baseSha": "8a2639fb55461081d5967d0047441532002d6243beafecbd37a62679f505aafd",
+        "nodes": [
+          "Root"
+        ]
+      },
+      "keyLux": 35000,
+      "loopDefault": true,
+      "mods": []
+    }
+  ]
+}
